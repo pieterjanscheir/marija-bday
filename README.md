@@ -2,6 +2,9 @@
 
 A personal thank-you page for Marija's birthday celebration on **15 August 2025** in Oslo. Friends can revisit the evening, see how long ago the party was, and listen to the shared playlist.
 
+- **Live**: <https://marija-bday.vercel.app>
+- **Status**: finished, no longer maintained. A static page without environment variables or tests.
+
 ## Features
 
 - **Multilingual** — English, Norwegian, Serbian, and Dutch
@@ -43,7 +46,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 | `pnpm dev`    | Start dev server (Turbopack) |
 | `pnpm build`  | Production build         |
 | `pnpm start`  | Serve production build   |
-| `pnpm lint`   | Run ESLint               |
+| `pnpm lint`   | Does not work: `next lint` was removed in Next.js 16. Use `pnpm exec eslint .` |
 
 ## Project structure
 
